@@ -136,7 +136,7 @@ footer li a{font:700 clamp(36px,5vw,60px)/1.25 var(--head);color:var(--gold)}
 .away{margin-top:clamp(56px,7vw,88px)}
 .away h3{font-size:clamp(34px,3.6vw,44px)}
 .away>p{margin-top:12px;font-size:20px;max-width:none}
-.shots{display:grid;grid-template-columns:1240fr 709fr 709fr;gap:32px 20px;margin-top:32px}
+.shots{display:grid;grid-template-columns:1240fr 1240fr 709fr 709fr;gap:32px 20px;margin-top:32px}
 .shots img{width:100%;border-radius:4px}
 .plum .shots figcaption{font-size:17px;line-height:1.4;color:#fff}
 .away>.credit{margin-top:28px;font-size:15px;color:#d9c3da}
@@ -152,7 +152,7 @@ footer li a{font:700 clamp(36px,5vw,60px)/1.25 var(--head);color:var(--gold)}
   .field.tall{display:block}
   .steps,.pair,.chats,.works{grid-template-columns:minmax(0,1fr)}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
-  .shots figure:first-child{grid-column:1/-1}
+  .shots .wide{grid-column:1/-1}
   .plum .shots figcaption{font-size:16px}
   .papers p{font-size:17px}
   .steps{gap:18px}
